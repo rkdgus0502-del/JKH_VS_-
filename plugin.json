@@ -1,0 +1,1 @@
+{ "name": "work-board", "version": "0.1.0", "description": "작업 현황 패널: 단계, 도구·에이전트 실시간 진행, 중간 보고, 메모리 연결 그래프", "types": "./types/index.d.ts" }

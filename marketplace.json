@@ -1,0 +1,13 @@
+{
+  "name": "work-board-share",
+  "owner": {
+    "name": "work-board"
+  },
+  "plugins": [
+    {
+      "name": "work-board",
+      "source": "./work-board",
+      "description": "작업 현황: 입력창 위 한 줄 진행도와 VS Code 하단 '작업 현황' 탭용 현황 파일"
+    }
+  ]
+}
